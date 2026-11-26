@@ -1,4 +1,4 @@
-# Customer_behavior_analysis - Data Analtics Poject
+# Customer_behavior_analysis
 
 ## Overview
 This project demonstrates an end-to-end data analytics workflow, starting from raw data to actionable insights. It covers data loading, cleaning, analysis, visualization, and reporting using industry-standard tools.
